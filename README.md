@@ -60,16 +60,7 @@
 
 ---
 
-## 🌟 Featured Projects
 
-| Project | Description | Technology |
-|---|---|---|
-| Portfolio Website | Personal developer portfolio | HTML, CSS, JS |
-| JavaScript Calculator | Interactive calculator | JavaScript |
-| Digital Timer | Functional countdown timer | HTML, CSS, JS |
-| CampusIQ | Student analytics dashboard | Python, HTML, CSS, JS |
-
----
 
 ## 🎯 Current Goals
 
