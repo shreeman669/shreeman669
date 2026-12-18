@@ -101,3 +101,111 @@
 <p align="center">
   Thanks for visiting my profile! ⭐
 </p>
+
+
+<h2 align="center">🚀 Featured Projects</h2>
+
+<p align="center">
+  <i>Turning ideas into real-world applications.</i>
+</p>
+
+<table align="center">
+<tr>
+<td width="50%">
+
+<h3 align="center">🎓 CampusIQ</h3>
+<p align="center">
+Student Analytics Dashboard
+</p>
+<p align="center">
+Analyze student performance, attendance,
+skills and placement readiness.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+<p align="center">
+<a href="YOUR_CAMPUSIQ_REPO_LINK">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+<td width="50%">
+
+<h3 align="center">🌐 Personal Portfolio</h3>
+<p align="center">
+Developer Portfolio Website
+</p>
+<p align="center">
+Showcase my skills, projects,
+achievements and developer journey.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+<p align="center">
+<a href="YOUR_PORTFOLIO_REPO_LINK">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%">
+
+<h3 align="center">🧮 JavaScript Calculator</h3>
+<p align="center">
+Interactive Calculator
+</p>
+<p align="center">
+Perform mathematical operations
+with a clean and responsive interface.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+<p align="center">
+<a href="YOUR_CALCULATOR_REPO_LINK">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+<td width="50%">
+
+<h3 align="center">⏱️ Digital Timer</h3>
+<p align="center">
+Countdown Timer Application
+</p>
+<p align="center">
+A simple timer with start, pause,
+reset and countdown functionality.
+</p>
+<p align="center">
+<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"/>
+</p>
+<p align="center">
+<a href="YOUR_TIMER_REPO_LINK">
+<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github"/>
+</a>
+</p>
+
+</td>
+</tr>
+</table>
+
+<h3 align="center">💡 More Projects Coming Soon...</h3>
+<p align="center">
+  <b>Build • Innovate • Improve • Repeat 🚀</b>
+</p>
